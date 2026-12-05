@@ -1,4 +1,4 @@
-## German providers for Cloudstream3
+## German providers for Cloudstream3 
 
 This repository contains a collection of German providers for CloudStream3.
 
