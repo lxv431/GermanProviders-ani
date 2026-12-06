@@ -1,0 +1,8 @@
+{
+  "name": "German providers repository",
+  "description": "German providers",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/lxv431/GermanProviders-ani/builds/plugins.json"
+  ]
+}
